@@ -1,0 +1,14 @@
+{
+    "BackgroundColor": 10000,
+    "HandColor": 10002,
+    "HourNumbers": 10009,
+    "HourTickColor": 10008,
+    "MinuteTicks": 10005,
+    "ProgressColor": 10006,
+    "RoundedDigits": 10011,
+    "ShowDate": 10007,
+    "ThinMinuteTicks": 10010,
+    "TickColor": 10001,
+    "TimeColor": 10003,
+    "TimeWeight": 10004
+}

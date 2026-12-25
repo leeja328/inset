@@ -1,0 +1,57 @@
+{
+    "displayName": "Inset",
+    "uuid": "02f9cb15-df7a-4c47-aa97-631f64fd7dc8",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+        "aplite",
+        "basalt",
+        "chalk",
+        "diorite",
+        "emery",
+        "gabbro"
+    ],
+    "watchapp": {
+        "watchface": true
+    },
+    "messageKeys": {
+        "BackgroundColor": 10000,
+        "TickColor": 10001,
+        "HandColor": 10002,
+        "TimeColor": 10003,
+        "TimeWeight": 10004,
+        "MinuteTicks": 10005,
+        "ProgressColor": 10006,
+        "ShowDate": 10007,
+        "HourTickColor": 10008,
+        "HourNumbers": 10009,
+        "ThinMinuteTicks": 10010,
+        "RoundedDigits": 10011
+    },
+    "resources": {
+        "media": []
+    },
+    "capabilities": [
+        "configurable"
+    ],
+    "name": "inset",
+    "shortName": "Inset",
+    "longName": "Inset",
+    "versionLabel": "1.0.0",
+    "companyName": "James Lee",
+    "manifestVersion": 2,
+    "appKeys": {
+        "BackgroundColor": 10000,
+        "TickColor": 10001,
+        "HandColor": 10002,
+        "TimeColor": 10003,
+        "TimeWeight": 10004,
+        "MinuteTicks": 10005,
+        "ProgressColor": 10006,
+        "ShowDate": 10007,
+        "HourTickColor": 10008,
+        "HourNumbers": 10009,
+        "ThinMinuteTicks": 10010,
+        "RoundedDigits": 10011
+    }
+}

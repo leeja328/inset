@@ -1,0 +1,49 @@
+{
+  "name": "inset",
+  "author": "James Lee",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "pebble": {
+    "displayName": "Inset",
+    "uuid": "02f9cb15-df7a-4c47-aa97-631f64fd7dc8",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "BackgroundColor",
+      "TickColor",
+      "HandColor",
+      "TimeColor",
+      "TimeWeight",
+      "MinuteTicks",
+      "ProgressColor",
+      "ShowDate",
+      "HourTickColor",
+      "HourNumbers",
+      "ThinMinuteTicks",
+      "RoundedDigits"
+    ],
+    "resources": {
+      "media": []
+    },
+    "capabilities": [
+      "configurable"
+    ]
+  },
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  }
+}
